@@ -20,4 +20,4 @@ Model Comparison
 | Long-term stability |  Smooth & stable |  Volatile zigzag |
 | Recommended for | Strategic planning | Short-term anomaly detection |
 
- Final verdict: ARIMA wins on historical fit but Prophet wins on forecast reliability — making it the better choice for multi-year hospital resource planning.
+ Final verdict: ARIMA wins on historical fit but Prophet wins on forecast reliability, making it the better choice for multi-year hospital resource planning.
